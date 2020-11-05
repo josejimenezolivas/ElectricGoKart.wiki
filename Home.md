@@ -9,6 +9,8 @@ Welcome to the Go_Kart wiki!
 [link](https://www.raspberrypi.org/forums/viewtopic.php?t=247293#p1510439)
 
 ```bash
+hcitool scan 
+// to scan local device mac addresses 
 sudo rfcomm bind <filename> <mac address of bluetooth module> 
 // note file name can be example: 0, name. resulting to /dev/rfcomm0, /dev/name
 sudo rfcomm release <filename>
