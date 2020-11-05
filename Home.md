@@ -5,7 +5,6 @@ Welcome to the Go_Kart wiki!
 
 ```bash
 sudo rfcomm bind <file name> <mac address of bluetooth module> 
-
 // note file name can be example: 0, name. resulting to /dev/rfcomm0, /dev/name
 sudo rfcomm release <filename>
 ```
