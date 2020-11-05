@@ -1,5 +1,7 @@
 Welcome to the Go_Kart wiki!
 
+# Personal Notes
+
 <in the pi>
 - enable Bluetooth connection from pi to Bluetooth module HC-05/06
 
