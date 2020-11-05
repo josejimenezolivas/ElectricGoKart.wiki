@@ -1,4 +1,4 @@
-[link](https://www.raspberrypi.org/forums/viewtopic.php?t=247293#p1510439)Welcome to the Go_Kart wiki!
+Welcome to the Go_Kart wiki!
 
 <in the pi>
 - enable Bluetooth connection from pi to Bluetooth module HC-05/06
