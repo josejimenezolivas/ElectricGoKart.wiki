@@ -4,7 +4,7 @@ Welcome to the Go_Kart wiki!
 - enable Bluetooth connection from pi to Bluetooth module HC-05/06
 
 ```bash
-sudo rfcomm bind <file name> <mac address of bluetooth module> 
+sudo rfcomm bind <filename> <mac address of bluetooth module> 
 // note file name can be example: 0, name. resulting to /dev/rfcomm0, /dev/name
 sudo rfcomm release <filename>
 ```
